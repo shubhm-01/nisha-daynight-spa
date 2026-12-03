@@ -40,7 +40,11 @@ The launch menu is deliberately value-led relative to published HSR Layout menus
 - Static deploy remains compatible with the existing Cloudflare Pages root-output setup.
 
 ## Cloudflare Pages
-The existing Pages project is connected to the repository's `main` branch with no build command and the repository root as its output. Review and merge the feature branch to main to trigger the production deployment. The current Pages subdomain is still the original project slug until the Pages project/domain is renamed separately.
+- Pages project identifier: `aqua-serene-spa-hsr-layout`.
+- Connected repository: `shubhm-01/nisha-daynight-spa`, production branch `main`.
+- Build command: blank; output directory: repository root `/`.
+- The production deployment for commit `5a226085c723f43d70d657aa230bb91f34014df1` completed successfully.
+- Existing public Pages hostname remains `https://nisha-daynight-spa.pages.dev`; Cloudflare's project rename changed the dashboard project identifier but did not change the existing `pages.dev` hostname. A branded custom domain can be connected when one is supplied.
 
 ## Verification before public launch
 - Check the rendered page at 360px, tablet and 1440px+ widths.

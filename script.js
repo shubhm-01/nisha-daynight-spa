@@ -40,8 +40,8 @@ import { REVIEWS } from "./src/data/reviews.js";
     },
     hasMap: mapUrl,
     openingHoursSpecification: [
-      { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], opens: "06:00", closes: "23:59" },
-      { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], opens: "00:00", closes: "03:00" }
+      { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], opens: SPA_DATA.operatingHours.open, closes: "23:59" },
+      { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], opens: "00:00", closes: SPA_DATA.operatingHours.close }
     ]
   };
   const schemaNode = q("#business-schema");
@@ -60,7 +60,7 @@ import { REVIEWS } from "./src/data/reviews.js";
     if (matching) {
       img.src = matching.src;
       img.dataset.fallback = matching.fallback || "";
-      img.alt = matching.alt || img.alt;
+      if (!img.alt) img.alt = matching.alt || "";
     }
     if (!img.dataset.fallback && IMAGES.hero) img.dataset.fallback = IMAGES.hero.fallback;
     addImageFallback(img);

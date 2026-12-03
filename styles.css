@@ -127,6 +127,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .filter-tab.is-active { border-color: var(--aqua); background: var(--aqua); color: #fff; }
 .treatment-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; }
 .treatment-row { min-width: 0; display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.treatment-thumb { width: 58px; height: 58px; object-fit: cover; background: var(--mist); }
+.treatment-row { grid-template-columns: 58px minmax(0,1fr) auto; }
 .treatment-main h3 { margin: 0 0 4px; font-family: var(--serif); font-size: 19px; line-height: 1.25; font-weight: 500; }
 .treatment-main p { max-width: 430px; margin: 0; color: var(--muted); font-size: 10px; line-height: 1.6; }
 .treatment-meta { margin-top: 8px; color: var(--muted); font-size: 8px; letter-spacing: .06em; }

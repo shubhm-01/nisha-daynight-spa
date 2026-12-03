@@ -25,3 +25,6 @@ export const OPERATING_HOURS = {
   label: "6:00 AM – 3:00 AM",
   display: "Open Daily · 6:00 AM – 3:00 AM"
 } as const;
+
+import { SPA_DATA as runtimeData } from "./spaData.js";
+export const SPA_DATA = { ...runtimeData, operatingHours: OPERATING_HOURS } as SpaData;

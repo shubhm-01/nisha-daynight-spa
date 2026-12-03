@@ -56,6 +56,7 @@ import { REVIEWS } from "./src/data/reviews.js";
       img.dataset.fallback = matching.fallback || "";
       if (!img.alt) img.alt = matching.alt || "";
     }
+    if (!img.dataset.fallback && IMAGES.hero) img.dataset.fallback = IMAGES.hero.fallback;
     if (img.dataset.fallback && !img.dataset.fallbackReady) {
       img.dataset.fallbackReady = "true";
       img.addEventListener("error", () => {
@@ -224,7 +225,8 @@ import { REVIEWS } from "./src/data/reviews.js";
       serviceSelect.value = value;
       selectedState.service = value;
       setDurationChoices(getCurrentItem());
-      if (guests === "couple") {
+      const selectedPackage = type === "package" ? packageById(id) : null;
+      if (guests === "couple" || (selectedPackage && selectedPackage.forTwo)) {
         const coupleRadio = q('input[name="guestType"][value^="Couple"]');
         if (coupleRadio) coupleRadio.checked = true;
       }

@@ -50,25 +50,20 @@ import { REVIEWS } from "./src/data/reviews.js";
   const galleryImages = IMAGES.gallery || [];
   const imageEls = qa("img");
   const knownAssets = Object.values(IMAGES).filter((item) => item && typeof item === "object" && !Array.isArray(item) && item.src);
+  const resolveImageAsset = (key) => {
+    if (key && key.startsWith("gallery-")) return (IMAGES.gallery || [])[Number(key.split("-")[1])];
+    return IMAGES[key];
+  };
   imageEls.forEach((img) => {
-    const matching = knownAssets.find((asset) => asset.src === img.getAttribute("src"));
+    const sourceAsset = resolveImageAsset(img.dataset.asset);
+    const matching = sourceAsset || knownAssets.find((asset) => asset.src === img.getAttribute("src"));
     if (matching) {
+      img.src = matching.src;
       img.dataset.fallback = matching.fallback || "";
-      if (!img.alt) img.alt = matching.alt || "";
+      img.alt = matching.alt || img.alt;
     }
     if (!img.dataset.fallback && IMAGES.hero) img.dataset.fallback = IMAGES.hero.fallback;
-    if (img.dataset.fallback && !img.dataset.fallbackReady) {
-      img.dataset.fallbackReady = "true";
-      img.addEventListener("error", () => {
-        if (!img.dataset.fallbackUsed && img.dataset.fallback) {
-          img.dataset.fallbackUsed = "true";
-          img.src = img.dataset.fallback;
-        } else {
-          img.classList.add("image-failed");
-          img.removeAttribute("src");
-        }
-      });
-    }
+    addImageFallback(img);
   });
 
   const heroImg = q(".hero-image");

@@ -1,0 +1,75 @@
+export const SPA_DATA = {
+  brandName: "Aqua Serene Spa - HSR Layout",
+  displayName: "Aqua Serene Spa",
+  locality: "HSR Layout, Bengaluru",
+  address: "254, 14th Main Rd, Sector 5, 7th Sector, HSR Layout, Bengaluru, Karnataka 560102",
+  landmark: "Near Nemo Aqua Pets",
+  phoneDisplay: "+91 87970 67041",
+  phoneTel: "+918797067041",
+  whatsapp: "918797067041",
+  whatsappUrl: "https://wa.me/918797067041",
+  directionsUrl: "https://www.google.com/maps/search/?api=1&query=Nemo+Aqua+Pets,+254,+14th+Main+Rd,+Sector+5,+7th+Sector,+HSR+Layout,+Bengaluru,+Karnataka+560102",
+  mapQuery: "Nemo Aqua Pets, 254, 14th Main Rd, Sector 5, 7th Sector, HSR Layout, Bengaluru, Karnataka 560102",
+  operatingHours: {
+    open: "06:00",
+    close: "03:00",
+    label: "6:00 AM – 3:00 AM",
+    display: "Open Daily · 6:00 AM – 3:00 AM"
+  },
+  paymentModes: ["UPI", "Credit / Debit Cards", "Cash"],
+  currency: "INR",
+  marketNote: "Value-led HSR Layout launch pricing",
+  services: [
+    { id:"swedish", name:"Swedish Relaxation", category:"massage", description:"Long, flowing strokes and gentle-to-medium pressure to ease everyday tension and invite deeper rest.", durations:[{minutes:60,price:1299},{minutes:90,price:1899}], imageKey:"massage" },
+    { id:"aromatherapy", name:"Aromatherapy Massage", category:"massage", description:"A full-body relaxation ritual with aromatic botanical oils selected around your preferred mood.", durations:[{minutes:60,price:1399},{minutes:90,price:1999}], imageKey:"oils" },
+    { id:"thai-dry", name:"Traditional Thai Dry", category:"massage", description:"A clothed, oil-free sequence of assisted stretches and rhythmic pressure to restore a sense of mobility.", durations:[{minutes:60,price:1499},{minutes:90,price:2099}], imageKey:"thai" },
+    { id:"balinese", name:"Balinese Massage", category:"massage", description:"A grounding blend of gentle stretches, palm pressure and flowing oil techniques.", durations:[{minutes:60,price:1499},{minutes:90,price:2099}], imageKey:"balinese" },
+    { id:"deep-tissue", name:"Deep Tissue Massage", category:"massage", description:"Slower, focused pressure for guests who prefer firmer bodywork around the back, shoulders and legs.", durations:[{minutes:60,price:1499},{minutes:90,price:2099}], imageKey:"deepTissue" },
+    { id:"hot-stone", name:"Hot Stone Ritual", category:"massage", description:"Warm basalt stones and considered massage strokes create a cocooning, deeply relaxing experience.", durations:[{minutes:60,price:1599},{minutes:90,price:2199}], imageKey:"stones" },
+    { id:"hot-oil", name:"Hot Oil Full Body", category:"massage", description:"A warm-oil full-body ritual with smooth, continuous strokes and an unhurried pace.", durations:[{minutes:60,price:1399},{minutes:90,price:1999}], imageKey:"oilMassage" },
+    { id:"sports-thai", name:"Sports & Thai Signature", category:"massage", description:"A more active combination of assisted stretching and focused pressure for post-workout relaxation.", durations:[{minutes:60,price:1599},{minutes:90,price:2199}], imageKey:"thai" },
+    { id:"four-hand", name:"Four-Hand Synchronised", category:"massage", description:"A premium, coordinated two-therapist experience with flowing, mirrored movements.", durations:[{minutes:60,price:2499},{minutes:90,price:3299}], recommended:true, imageKey:"fourHand" },
+    { id:"couples-massage", name:"Couples Massage Experience", category:"massage", description:"A side-by-side massage journey in a private couple-suite setting, priced for two guests.", durations:[{minutes:90,price:4499,forTwo:true},{minutes:120,price:5499,forTwo:true}], recommended:true, imageKey:"couple" },
+
+    { id:"abhyanga", name:"Abhyanga Warm-Oil Ritual", category:"ayurvedic", description:"A traditional warm-oil body ritual with rhythmic strokes and a grounding, restorative pace.", durations:[{minutes:60,price:1499},{minutes:90,price:2099}], imageKey:"ayurveda" },
+    { id:"shirodhara", name:"Shirodhara", category:"ayurvedic", description:"A traditional forehead oil-flow ritual, offered after a brief suitability and comfort conversation.", durations:[{minutes:45,price:1599},{minutes:60,price:1999}], recommended:true, imageKey:"shirodhara" },
+    { id:"royal-indian", name:"Royal Indian Ritual", category:"ayurvedic", description:"A longer, unhurried Ayurvedic-inspired sequence bringing together warm oils and focused bodywork.", durations:[{minutes:90,price:2299},{minutes:120,price:2999}], imageKey:"ayurveda" },
+    { id:"udvartana", name:"Udvartana Herbal Exfoliation", category:"ayurvedic", description:"A traditional herbal powder application with invigorating rhythmic movements.", durations:[{minutes:60,price:1599},{minutes:90,price:2199}], imageKey:"herbs" },
+    { id:"marma", name:"Marma Therapy", category:"ayurvedic", description:"A gentle, attentive ritual focused on traditional marma points and a sense of whole-body ease.", durations:[{minutes:45,price:1099},{minutes:60,price:1399}], imageKey:"ayurveda" },
+    { id:"herbal-potli", name:"Herbal Potli Massage", category:"ayurvedic", description:"Warm herbal bundles are used with rhythmic compressions for a comforting body ritual.", durations:[{minutes:60,price:1499},{minutes:90,price:2099}], imageKey:"potli" },
+    { id:"ayurvedic-scalp", name:"Ayurvedic Scalp Nourishment", category:"ayurvedic", description:"A soothing scalp-focused ritual with a nourishing oil application and gentle massage.", durations:[{minutes:30,price:799},{minutes:45,price:999}], imageKey:"scalp" },
+    { id:"herbal-foot", name:"Herbal Foot Renewal", category:"ayurvedic", description:"A calming foot soak and botanical foot-care sequence to finish the day on a softer note.", durations:[{minutes:30,price:799},{minutes:45,price:1099}], imageKey:"feet" },
+
+    { id:"champi", name:"Head & Scalp (Champi)", category:"focused", description:"A focused head, scalp and upper-neck massage to help you switch off from a busy day.", durations:[{minutes:30,price:699},{minutes:45,price:999}], imageKey:"scalp" },
+    { id:"back-massage", name:"Back Massage", category:"focused", description:"Focused, adjustable-pressure work across the back for guests who carry tension through the day.", durations:[{minutes:30,price:799},{minutes:45,price:1099}], imageKey:"back" },
+    { id:"foot-reflexology", name:"Foot Reflexology", category:"focused", description:"A considered foot-pressure sequence for a grounding pause after commuting or standing.", durations:[{minutes:30,price:799},{minutes:45,price:1099}], imageKey:"feet" },
+    { id:"neck-shoulder", name:"Neck & Shoulder Release", category:"focused", description:"Targeted, pressure-adjustable care for guests with desk-heavy routines and screen fatigue.", durations:[{minutes:30,price:799},{minutes:45,price:1099}], imageKey:"shoulder" },
+    { id:"express-back-neck", name:"Express Back, Neck & Shoulder", category:"focused", description:"A compact focus-area session for a little reset between work and the rest of your day.", durations:[{minutes:30,price:899},{minutes:45,price:1199}], imageKey:"back" },
+    { id:"hot-towel-feet", name:"Hot Towel Foot Ritual", category:"focused", description:"A warm towel compress, gentle exfoliation and relaxing foot massage in one short ritual.", durations:[{minutes:30,price:799},{minutes:45,price:1099}], imageKey:"feet" },
+    { id:"express-scalp", name:"Express Scalp & Temple", category:"focused", description:"A shorter scalp and temple massage designed for a calm pause in a busy schedule.", durations:[{minutes:30,price:699},{minutes:45,price:899}], imageKey:"scalp" },
+
+    { id:"express-facial", name:"Express Facial", category:"facials", description:"A quick cleanse, gentle exfoliation and hydration refresh for time-conscious guests.", durations:[{minutes:30,price:899}], imageKey:"facial" },
+    { id:"hydrating-facial", name:"Hydrating Facial", category:"facials", description:"A moisture-led facial ritual with a gentle cleanse, mask and nourishing finish.", durations:[{minutes:45,price:1299}], imageKey:"facial" },
+    { id:"brightening-facial", name:"Brightening Facial", category:"facials", description:"A glow-focused facial sequence with gentle exfoliation and a brightening mask.", durations:[{minutes:45,price:1399}], imageKey:"facial" },
+    { id:"age-defying-facial", name:"Age-Defying Facial", category:"facials", description:"A longer facial ritual with a massage-led finish and nourishing skincare textures.", durations:[{minutes:60,price:1699}], imageKey:"facial" },
+    { id:"signature-facial", name:"Signature Aqua Facial", category:"facials", description:"A personalised cleanse, exfoliation and hydration ritual selected around your skin preference.", durations:[{minutes:60,price:1799}], imageKey:"facial" },
+    { id:"coffee-polish", name:"Coffee Body Polish", category:"facials", description:"A full-body exfoliation ritual using a coffee-inspired polish followed by a moisturising finish.", durations:[{minutes:45,price:1299},{minutes:60,price:1599}], imageKey:"bodyPolish" },
+    { id:"rice-oat-polish", name:"Rice & Oatmeal Body Polish", category:"facials", description:"A gentle-feeling body polish with rice and oatmeal textures and a soft moisturising finish.", durations:[{minutes:45,price:1299},{minutes:60,price:1599}], imageKey:"bodyPolish" },
+    { id:"body-wrap", name:"Nourishing Body Wrap", category:"facials", description:"A cocooning body treatment with a nourishing wrap and a slow, hydrating finish.", durations:[{minutes:60,price:1799}], imageKey:"bodyWrap" },
+    { id:"salt-polish", name:"Mineral Salt Body Polish", category:"facials", description:"A refreshing mineral-inspired exfoliation ritual for guests who enjoy a more invigorating polish.", durations:[{minutes:45,price:1399},{minutes:60,price:1699}], imageKey:"bodyPolish" }
+  ],
+  packages: [
+    {id:"aqua-slow-down",name:"The Aqua Slow Down",duration:90,price:2699,description:"A full-body unwind with aromatherapy and a slower finishing ritual.",includes:["Aroma body massage","Warm herbal infusion","Quiet rest time"],imageKey:"slowDown"},
+    {id:"deep-reset",name:"The Deep Reset",duration:90,price:2999,description:"A more focused reset for guests who prefer deliberate, firmer bodywork.",includes:["Deep Tissue release","Back & shoulder focus","Warm towel finish"],imageKey:"deepReset"},
+    {id:"royal-ayurvedic",name:"The Royal Ayurvedic Ritual",duration:120,price:3599,description:"A longer warm-oil journey inspired by traditional Indian wellness rituals.",includes:["Abhyanga warm-oil","Herbal potli finish","Herbal welcome infusion"],imageKey:"royal"},
+    {id:"skin-body-glow",name:"The Skin & Body Glow",duration:120,price:3299,description:"A head-to-toe refresh pairing body exfoliation with a facial ritual.",includes:["Body polish","Hydrating facial","Nourishing finish"],imageKey:"glow"},
+    {id:"together-couple",name:"The Together Couple Ritual",duration:90,price:4999,forTwo:true,description:"A shared side-by-side escape for two in a private couple-suite setting.",includes:["Two 90-min massages","Couple suite request","Herbal welcome for two"],imageKey:"together",recommended:true},
+    {id:"bespoke-long-reset",name:"The Bespoke Long Reset",duration:120,price:4199,description:"A longer, personalised journey built around your preferred pressure and focus areas.",includes:["Choose your massage style","Personalised focus areas","Extended wind-down"],imageKey:"bespoke"}
+  ],
+  categories: [
+    {id:"massage",label:"Massage therapies"},
+    {id:"ayurvedic",label:"Ayurvedic rituals"},
+    {id:"focused",label:"Focused care (30–45 min)"},
+    {id:"facials",label:"Facials & body scrubs"}
+  ]
+};

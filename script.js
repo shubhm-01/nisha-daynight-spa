@@ -84,15 +84,17 @@ import { REVIEWS } from "./src/data/reviews.js";
     const filtered = SPA_DATA.services.filter((service) => filter === "all" || service.category === filter);
     menuList.innerHTML = filtered.map((service) => {
       const first = service.durations[0];
+      const photo = IMAGES[service.imageKey] || IMAGES.hero;
       const range = service.durations.length > 1
         ? money(first.price) + " – " + money(service.durations[service.durations.length - 1].price)
         : money(first.price);
       const durationText = service.durations.map((item) => item.minutes + " min").join(" / ");
-      return '<article class="treatment-row">' +
+      return '<article class="treatment-row"><img class="treatment-thumb" src="' + escapeHtml(photo.src) + '" data-fallback="' + escapeHtml(photo.fallback || "") + '" alt="' + escapeHtml(photo.alt || service.name) + '" loading="lazy">' +
         '<div class="treatment-main"><h3>' + escapeHtml(service.name) + (service.recommended ? '<span class="recommended-tag">Prior booking recommended</span>' : "") + '</h3>' +
         '<p>' + escapeHtml(service.description) + '</p><div class="treatment-meta">' + escapeHtml(categoryName(service.category)) + ' · ' + escapeHtml(durationText) + '</div></div>' +
         '<div class="treatment-action"><span class="treatment-price">' + range + '</span><button type="button" data-book-service="' + escapeHtml(service.id) + '">Select & book ↗</button></div></article>';
     }).join("");
+    qa(".treatment-thumb", menuList).forEach(addImageFallback);
   };
   renderTreatmentRows();
 

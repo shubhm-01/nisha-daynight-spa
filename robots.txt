@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nisha-daynight-spa.pages.dev/sitemap.xml
+# [VERIFY] Update sitemap URL when switching from pages.dev to custom domain (e.g., https://aquaserenespa.in/sitemap.xml)
+Sitemap: https://aquaserenespa.pages.dev/sitemap.xml

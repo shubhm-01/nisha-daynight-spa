@@ -1,4 +1,35 @@
+# Cloudflare Pages _headers configuration
+# Reference: https://developers.cloudflare.com/pages/configuration/headers/
+
 /*
   X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/styles.css
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/spa-data.js
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/app.js
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# ---------------------------------------------------------------------------
+# CUSTOM DOMAIN CUTOVER: Prevent duplicate-content indexing on pages.dev
+# Uncomment the two lines below once your custom domain (e.g. aquaserenespa.in)
+# is live and connected in Cloudflare Pages:
+#
+# https://aquaserenespa.pages.dev/*
+#   X-Robots-Tag: noindex
+# ---------------------------------------------------------------------------

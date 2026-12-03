@@ -18,3 +18,10 @@ export type SpaData = {
 };
 
 // Browser runtime source: ./spaData.js. Keep the two exports in sync when editing.
+
+export const OPERATING_HOURS = {
+  open: "06:00",
+  close: "03:00",
+  label: "6:00 AM – 3:00 AM",
+  display: "Open Daily · 6:00 AM – 3:00 AM"
+} as const;

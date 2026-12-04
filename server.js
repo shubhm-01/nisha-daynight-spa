@@ -24,5 +24,5 @@ app.get("*", (_req, res) => {
 });
 
 app.listen(port, host, () => {
-  console.log(`Aqua Serene Spa server running at http://${host}:${port}`);
+  console.log(`Aqua Serene Parlour - HSR Layout server running at http://${host}:${port}`);
 });

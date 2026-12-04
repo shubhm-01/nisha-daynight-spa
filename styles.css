@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Aqua Serene Spa – HSR Layout (v2)
+   Aqua Serene Parlour - HSR Layout (v2)
    Quiet Botanical Luxury · WCAG 2.2 AA · Compositor-Only Motion
    ========================================================================== */
 
@@ -518,7 +518,7 @@ button {
 }
 
 .media-fallback.is-img-error::before {
-  content: "Aqua Serene Spa · HSR Layout";
+  content: "Aqua Serene Parlour · HSR Layout";
   position: absolute;
   inset: 0;
   display: grid;

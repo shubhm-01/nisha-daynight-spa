@@ -831,3 +831,5 @@ body {
   .experience-card:hover,.editorial-feature-media:hover img,.experience-card:hover .experience-image img {transform:none!important}
   [data-gsap-reveal] {will-change:auto}
 }
+
+.experience-image { width:100%; padding:0; border:0; text-align:left; cursor:pointer; }

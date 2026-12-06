@@ -1,0 +1,646 @@
+/* ==========================================================================
+   Aqua Serene Parlour — Dhun-inspired editorial redesign
+   Visual reference only: original copy, imagery and business details retained.
+   ========================================================================== */
+
+:root {
+  --bg-canvas: #fdf8f3;
+  --bg-linen: #eeeae5;
+  --bg-card: #fffdfb;
+  --ink: #3f323b;
+  --ink-secondary: #62545c;
+  --ink-muted: #82757b;
+  --sage: #84180c;
+  --sage-hover: #65130b;
+  --bronze: #c2b08d;
+  --bronze-ink: #87241a;
+  --bronze-light: #d8c0c0;
+  --surface-dark: #3f323b;
+  --surface-dark-card: #4b3941;
+  --surface-dark-featured: #5a3438;
+  --ink-inverse: #fdf8f3;
+  --ink-inverse-muted: #e9dfdc;
+  --border: rgba(63, 50, 59, 0.12);
+  --border-strong: rgba(63, 50, 59, 0.25);
+  --border-inverse: rgba(253, 248, 243, 0.2);
+  --error: #9b2c2c;
+  --error-bg: #fdf2f2;
+  --success: #1e5631;
+  --success-bg: #eff7f2;
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --container-max: 1240px;
+  --gutter: clamp(1rem, 4.2vw, 3.25rem);
+  --section-py: clamp(4.75rem, 8vw, 7.5rem);
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --header-height: 76px;
+}
+
+html {
+  background: var(--bg-canvas);
+  scroll-padding-top: calc(var(--header-height) + 1.25rem);
+}
+
+body {
+  background: var(--bg-canvas);
+  color: var(--ink);
+  letter-spacing: 0.005em;
+}
+
+::selection {
+  background: rgba(132, 24, 12, 0.16);
+  color: var(--ink);
+}
+
+/* Header */
+.site-header {
+  background: rgba(253, 248, 243, 0.94);
+  border-bottom: 1px solid rgba(63, 50, 59, 0.1);
+  backdrop-filter: blur(16px);
+}
+
+.header-inner {
+  min-height: var(--header-height);
+}
+
+.brand-wordmark,
+.footer-wordmark {
+  font-family: var(--font-serif);
+  letter-spacing: -0.035em;
+}
+
+.brand-wordmark {
+  font-size: clamp(1.2rem, 1.7vw, 1.5rem);
+  color: var(--ink);
+}
+
+.desktop-nav {
+  gap: clamp(1rem, 2vw, 2rem);
+}
+
+.desktop-nav a {
+  color: var(--ink-secondary);
+  font-size: 0.875rem;
+  letter-spacing: 0.015em;
+}
+
+.desktop-nav a::after {
+  background: var(--sage);
+}
+
+.menu-toggle {
+  border-radius: 50%;
+  border-color: var(--border-strong);
+}
+
+.mobile-drawer {
+  border-color: var(--border);
+  background: var(--bg-canvas);
+}
+
+.mobile-drawer-inner > a {
+  border-color: var(--border);
+}
+
+/* Buttons */
+.btn {
+  min-height: 48px;
+  padding-inline: 1.65rem;
+  border-radius: 999px;
+  letter-spacing: 0.015em;
+}
+
+.btn-sm {
+  min-height: 42px;
+  padding-inline: 1.3rem;
+}
+
+.btn-primary {
+  background: var(--sage);
+  color: #fffdfb;
+}
+
+.btn-primary:hover {
+  background: var(--sage-hover);
+}
+
+.btn-bronze {
+  background: var(--bronze-light);
+  color: var(--ink);
+}
+
+/* Hero — centered editorial composition using the business's own image */
+.hero {
+  min-height: clamp(640px, 88svh, 860px);
+  align-items: center;
+  text-align: center;
+  background: #30242b;
+}
+
+.hero-media img {
+  object-position: center 52%;
+  transform: scale(1.015);
+}
+
+.hero-scrim {
+  background:
+    linear-gradient(90deg, rgba(30, 22, 27, 0.58) 0%, rgba(30, 22, 27, 0.38) 50%, rgba(30, 22, 27, 0.58) 100%),
+    linear-gradient(0deg, rgba(30, 22, 27, 0.7) 0%, rgba(30, 22, 27, 0.12) 58%, rgba(30, 22, 27, 0.2) 100%);
+}
+
+.hero-content {
+  width: min(100% - (var(--gutter) * 2), 980px);
+  margin-inline: auto;
+  padding-block: clamp(4rem, 8vw, 6rem);
+}
+
+.hero-content::before {
+  content: "";
+  display: block;
+  width: 1px;
+  height: 56px;
+  margin: 0 auto 1.65rem;
+  background: var(--bronze-light);
+  opacity: 0.9;
+}
+
+.hero-meta {
+  justify-content: center;
+  gap: 0.55rem 0.85rem;
+  margin-bottom: 1.5rem;
+  color: #e7d2cc;
+  font-size: 0.8125rem;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  max-width: 14ch;
+  margin-inline: auto;
+  font-size: clamp(3rem, 6.5vw, 5.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.hero-title em {
+  color: #e7c9c1;
+}
+
+.hero-lead {
+  max-width: 43rem;
+  margin: 1.5rem auto 0;
+  color: rgba(253, 248, 243, 0.92);
+  font-size: clamp(1rem, 1.35vw, 1.125rem);
+  line-height: 1.8;
+}
+
+.hero-actions {
+  justify-content: center;
+  gap: 1rem 1.5rem;
+  margin-top: 2.25rem;
+}
+
+.hero-actions .btn-light {
+  background: var(--bg-canvas);
+  color: var(--ink);
+}
+
+.hero-actions .btn-light:hover {
+  background: #fff;
+}
+
+.link-light {
+  border-bottom-color: rgba(253, 248, 243, 0.58);
+}
+
+.hero-summary-strip {
+  max-width: 900px;
+  margin: clamp(3rem, 5vw, 4.5rem) auto 0;
+  gap: 1.25rem 2rem;
+  border-top-color: rgba(253, 248, 243, 0.3);
+}
+
+.summary-label {
+  color: #e7c9c1;
+  letter-spacing: 0.12em;
+}
+
+.hero-summary-item strong {
+  color: #fffdfb;
+  font-weight: 500;
+}
+
+/* Section rhythm and editorial typography */
+.section {
+  padding-block: var(--section-py);
+}
+
+.section-tinted {
+  background: var(--bg-linen);
+}
+
+.eyebrow {
+  color: var(--bronze-ink);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+}
+
+.section-heading {
+  font-size: clamp(2.25rem, 4.2vw, 3.65rem);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.subsection-heading {
+  font-size: clamp(1.8rem, 3vw, 2.55rem);
+  letter-spacing: -0.03em;
+}
+
+.section-heading em,
+.subsection-heading em {
+  color: var(--sage);
+}
+
+.section-bar {
+  gap: 2.5rem;
+  margin-bottom: clamp(2.25rem, 4vw, 3.5rem);
+}
+
+.section-aside {
+  color: var(--ink-secondary);
+  max-width: 28rem;
+}
+
+/* The sanctuary / editorial split */
+.editorial-split {
+  gap: clamp(2.5rem, 6vw, 6rem);
+}
+
+.editorial-prose .lead-serif {
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+  line-height: 1.5;
+}
+
+.inclusions-grid {
+  border-color: var(--border-strong);
+}
+
+.monogram {
+  border-color: var(--bronze);
+  color: var(--sage);
+}
+
+.amenity-card {
+  padding: clamp(1.5rem, 2.5vw, 2rem);
+  background: rgba(255, 253, 251, 0.78);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 36px rgba(63, 50, 59, 0.035);
+}
+
+.amenity-card h4,
+.treatment-main h3 {
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+}
+
+/* Treatment menu */
+.filter-bar {
+  gap: 0.6rem;
+  border-color: var(--border-strong);
+}
+
+.filter-btn {
+  min-height: 42px;
+  padding-inline: 1.15rem;
+  border-radius: 999px;
+  border-color: var(--border-strong);
+  background: rgba(255, 253, 251, 0.45);
+  color: var(--ink-secondary);
+}
+
+.filter-btn:hover {
+  border-color: var(--sage);
+  color: var(--sage);
+}
+
+.filter-btn.is-active {
+  background: var(--sage);
+  border-color: var(--sage);
+  color: #fff;
+}
+
+.treatment-grid {
+  gap: 1rem;
+}
+
+.treatment-card {
+  padding: clamp(1.35rem, 2.4vw, 1.9rem);
+  border: 1px solid rgba(63, 50, 59, 0.1);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  box-shadow: 0 12px 36px rgba(63, 50, 59, 0.045);
+  transition: transform 0.28s var(--ease-out), box-shadow 0.28s var(--ease-out), border-color 0.28s var(--ease-out);
+}
+
+.treatment-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(132, 24, 12, 0.24);
+  box-shadow: 0 18px 42px rgba(63, 50, 59, 0.085);
+}
+
+.item-meta {
+  color: var(--bronze-ink);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+
+.treatment-pricing {
+  border-top-color: var(--border);
+}
+
+.rate-list dd {
+  color: var(--sage);
+}
+
+.select-link {
+  color: var(--sage);
+  border-bottom-color: var(--bronze);
+}
+
+/* Packages — deep plum surface and muted rose details */
+.section-dark {
+  background: var(--surface-dark);
+  color: var(--ink-inverse);
+}
+
+.package-card {
+  padding: clamp(1.5rem, 2.8vw, 2.15rem);
+  background: var(--surface-dark-card);
+  border-color: rgba(253, 248, 243, 0.14);
+  border-radius: var(--radius-md);
+}
+
+.package-card-featured {
+  background: var(--surface-dark-featured);
+  border-color: rgba(216, 192, 192, 0.55);
+}
+
+.package-index {
+  color: #e7c9c1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.package-card h3 {
+  font-size: clamp(1.45rem, 2vw, 1.8rem);
+  letter-spacing: -0.02em;
+}
+
+.package-price {
+  color: #fffdfb;
+}
+
+.package-card .btn-light {
+  border-radius: 999px;
+}
+
+/* Gallery and film */
+.gallery-grid {
+  gap: 1rem;
+}
+
+.gallery-card,
+.gallery-card-wide {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.gallery-card img {
+  transition: transform 0.7s var(--ease-out);
+}
+
+.gallery-card:hover img {
+  transform: scale(1.045);
+}
+
+.gallery-caption {
+  padding-top: 2.5rem;
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+}
+
+.film-frame {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.film-scrim {
+  background:
+    linear-gradient(to top, rgba(38, 27, 33, 0.9) 0%, rgba(38, 27, 33, 0.4) 55%, rgba(38, 27, 33, 0.12) 100%);
+}
+
+/* Reviews, booking and location */
+.verified-review-card,
+.booking-card,
+.map-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  box-shadow: 0 14px 40px rgba(63, 50, 59, 0.045);
+}
+
+.commitments-panel,
+.commitment-row {
+  border-color: var(--border);
+}
+
+.booking-layout {
+  gap: clamp(2.5rem, 6vw, 6rem);
+}
+
+.booking-card {
+  padding: clamp(1.5rem, 3.5vw, 2.75rem);
+}
+
+.booking-card-header h3 {
+  font-size: 1.85rem;
+}
+
+.segment-option span,
+.duration-btn,
+.field input[type="text"],
+.field input[type="tel"],
+.field input[type="date"],
+.field select,
+.field textarea {
+  border-radius: 8px;
+}
+
+.segment-option input:checked + span,
+.duration-btn.is-selected {
+  background: var(--sage);
+  border-color: var(--sage);
+}
+
+.estimate-panel {
+  background: #f5eee9;
+  border-color: rgba(132, 24, 12, 0.12);
+  border-radius: var(--radius-md);
+}
+
+.estimate-value {
+  color: var(--sage);
+}
+
+.location-info {
+  padding: clamp(1.5rem, 3vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+}
+
+.location-title {
+  font-family: var(--font-serif);
+  letter-spacing: -0.025em;
+}
+
+.location-facts > div {
+  border-color: var(--border);
+}
+
+.faq-list details {
+  border-color: var(--border-strong);
+}
+
+.faq-list summary {
+  color: var(--ink);
+}
+
+/* Footer */
+.site-footer {
+  background: #30242b;
+  color: var(--ink-inverse);
+}
+
+.footer-wordmark {
+  color: var(--ink-inverse);
+}
+
+.site-footer p,
+.footer-col a,
+.footer-hours {
+  color: rgba(253, 248, 243, 0.76);
+}
+
+.site-footer a:hover {
+  color: #e7c9c1;
+}
+
+.footer-col,
+.footer-brand {
+  border-color: rgba(253, 248, 243, 0.16);
+}
+
+/* Responsive refinement */
+@media (max-width: 820px) {
+  .hero {
+    min-height: 760px;
+  }
+
+  .hero-summary-strip {
+    grid-template-columns: 1fr;
+    max-width: 30rem;
+    text-align: left;
+    gap: 1rem;
+  }
+
+  .hero-summary-item {
+    padding-block: 0.1rem;
+  }
+
+  .section-bar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 575px) {
+  :root {
+    --header-height: 64px;
+    --section-py: 4.25rem;
+  }
+
+  .hero {
+    min-height: 790px;
+    text-align: left;
+  }
+
+  .hero-content {
+    padding-block: 4rem 3.5rem;
+  }
+
+  .hero-content::before {
+    margin-inline: 0;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-meta {
+    justify-content: flex-start;
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+  }
+
+  .hero-title {
+    margin-inline: 0;
+    font-size: clamp(2.65rem, 12vw, 3.5rem);
+    max-width: 11ch;
+  }
+
+  .hero-lead {
+    margin-inline: 0;
+    font-size: 0.98rem;
+  }
+
+  .hero-actions {
+    justify-content: flex-start;
+    gap: 0.85rem 1rem;
+  }
+
+  .hero-summary-strip {
+    margin-top: 2.5rem;
+    padding-top: 1.25rem;
+  }
+
+  .treatment-grid,
+  .packages-grid,
+  .amenity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .treatment-card {
+    padding: 1.25rem;
+  }
+
+  .footer-grid {
+    gap: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .treatment-card,
+  .gallery-card img,
+  .btn {
+    transition: none !important;
+  }
+
+  .treatment-card:hover,
+  .gallery-card:hover img {
+    transform: none !important;
+  }
+}

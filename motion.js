@@ -7,6 +7,19 @@
 
   if (!gsap || !ScrollTrigger) return;
 
+  const heroVideo = document.querySelector(".hero-video");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const saveData = Boolean(navigator.connection && navigator.connection.saveData);
+  const smallScreen = window.matchMedia("(max-width: 767px)").matches;
+
+  if (heroVideo && (reduceMotion || saveData || smallScreen)) {
+    heroVideo.pause();
+    heroVideo.removeAttribute("autoplay");
+    heroVideo.preload = "none";
+    heroVideo.querySelectorAll("source").forEach((source) => source.remove());
+    heroVideo.load();
+  }
+
   gsap.registerPlugin(ScrollTrigger);
 
   const media = gsap.matchMedia();

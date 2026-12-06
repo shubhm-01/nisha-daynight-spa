@@ -6,7 +6,7 @@
   <title>Aqua Serene Parlour - HSR Layout | Wellness on 14th Main Rd</title>
   <meta name="description" content="Quiet luxury wellness at Aqua Serene Parlour on 14th Main Rd, HSR Layout, Bengaluru. Full-body sessions from ₹1,299 &amp; couple suites. WhatsApp: +91 87970 67041.">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="theme-color" content="#1A2E26">
+  <meta name="theme-color" content="#3F323B">
 
   <!-- [VERIFY] Update canonical, og:url, and og:image origin upon custom domain cutover (e.g., https://aquaserenespa.in/) -->
   <link rel="canonical" href="https://aquaserenespa.pages.dev/">
@@ -29,8 +29,9 @@
   <link rel="preload" as="image" href="/assets/images/hero-sanctuary.jpg" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/redesign.css">
 
   <!-- LocalBusiness (DaySpa) Structured Data — Synchronized with spa-data.js (Zero fabricated ratings/reviews) -->
   <script type="application/ld+json" id="schema-dayspa">
@@ -186,16 +187,24 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header class="site-header" id="top">
+  <div class="announcement-bar" role="note" aria-label="Spa hours and location">
+  <div class="container announcement-inner">
+    <span>Everyday wellness, a little closer to home</span>
+    <span class="announcement-meta">HSR Layout, Bengaluru <span aria-hidden="true">·</span> Open daily 6:00 AM – 3:00 AM</span>
+    <a href="tel:+918797067041">Call +91 87970 67041</a>
+  </div>
+</div>
+
+<header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand-wordmark" href="#top" aria-label="Aqua Serene Parlour - HSR Layout home">Aqua Serene Parlour</a>
 
       <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#sanctuary">Our Sanctuary</a>
+        <a href="#featured-experiences">Experiences</a>
         <a href="#treatments">Treatments</a>
-        <a href="#packages">Packages</a>
-        <a href="#sanctuary">Sanctuary</a>
-        <a href="#location">Location</a>
-        <a href="#faq">FAQ</a>
+        <a href="#packages">Journeys</a>
+        <a href="#location">Visit</a>
       </nav>
 
       <div class="header-cta-zone">
@@ -216,10 +225,11 @@
 
     <nav class="mobile-drawer" id="mobile-nav" aria-label="Mobile navigation" inert>
       <div class="container mobile-drawer-inner">
+        <a href="#sanctuary">Our Sanctuary</a>
+        <a href="#featured-experiences">Experiences</a>
         <a href="#treatments">Treatments</a>
-        <a href="#packages">Packages</a>
-        <a href="#sanctuary">Sanctuary</a>
-        <a href="#location">Location</a>
+        <a href="#packages">Curated Journeys</a>
+        <a href="#location">Visit</a>
         <a href="#faq">FAQ</a>
         <div class="mobile-drawer-actions">
           <a class="btn btn-primary" href="#booking">Book on WhatsApp</a>
@@ -233,6 +243,9 @@
     <!-- HERO -->
     <section class="hero" aria-labelledby="hero-heading">
       <div class="hero-media media-fallback">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="/assets/images/film-poster.jpg" aria-hidden="true">
+          <source src="https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4" type="video/mp4">
+        </video>
         <img
           src="/assets/images/hero-sanctuary.jpg"
           alt="Private indoor luxury treatment suite with honed travertine walls, timber massage table, crisp alabaster linen, and fresh eucalyptus at Aqua Serene Parlour - HSR Layout"
@@ -278,7 +291,96 @@
           </div>
         </div>
       </div>
+          <div class="hero-scroll-cue">
+        <a href="#editorial-intro"><span class="hero-scroll-line" aria-hidden="true"></span><span>Scroll to explore</span></a>
+      </div>
+</section>
+    <!-- CENTERED INTRO — reference-inspired editorial pause -->
+    <section class="editorial-intro" id="editorial-intro">
+      <div class="container editorial-intro-inner" data-gsap-reveal>
+        <p class="eyebrow">A quieter kind of luxury</p>
+        <h2>Make room for <em>feeling restored.</em></h2>
+        <p>
+          Aqua Serene Parlour brings thoughtful massage, warm-oil rituals, and private-suite comfort to everyday life in HSR Layout. A considered pause, without travelling far from home.
+        </p>
+        <span class="editorial-rule" aria-hidden="true"></span>
+      </div>
     </section>
+
+    <!-- EDITORIAL IMAGE + STORY -->
+    <section class="editorial-feature" id="ritual-approach">
+      <div class="container editorial-feature-grid">
+        <figure class="editorial-feature-media" data-gsap-reveal>
+          <img src="/assets/images/ayurvedic-ritual.jpg" alt="Warm herbal oil and botanical compresses prepared for an Ayurvedic-inspired spa ritual" width="1200" height="900" loading="lazy" decoding="async">
+          <figcaption>Warm oils · Thoughtful touch · Unhurried time</figcaption>
+        </figure>
+        <div class="editorial-feature-copy" data-gsap-reveal>
+          <p class="eyebrow">A ritual, shaped around you</p>
+          <h2>Traditional touch. <em>Modern-day ease.</em></h2>
+          <p class="editorial-feature-lead">
+            Choose the pace, pressure, and treatment that feel right for your day. From flowing full-body massage to traditional warm-oil rituals and focused care, every visit begins with a conversation about comfort.
+          </p>
+          <div class="editorial-feature-points">
+            <div><span>01</span><p>Private air-conditioned single suites</p></div>
+            <div><span>02</span><p>Fresh sanitised linens prepared for every guest</p></div>
+            <div><span>03</span><p>Clear INR prices and full listed therapy duration</p></div>
+          </div>
+          <a class="text-action" href="#treatments">Explore all treatments <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED EXPERIENCES — cards link into the existing booking calculator -->
+    <section class="featured-experiences" id="featured-experiences">
+      <div class="container">
+        <div class="section-bar" data-gsap-reveal>
+          <div>
+            <p class="eyebrow">A place to begin</p>
+            <h2 class="section-heading">Experiences to <em>come back to.</em></h2>
+          </div>
+          <p class="section-aside">A few considered ways to slow down, reset, and make a little more space for yourself.</p>
+        </div>
+        <div class="experience-track">
+          <article class="experience-card" data-gsap-reveal>
+            <button class="experience-image" type="button" data-select-item="classic-relaxation" aria-label="Select Classic Relaxation Full-Body Massage">
+              <img src="/assets/images/massage-ritual.jpg" alt="Massage oils and warm stones prepared for a full-body massage" width="1200" height="900" loading="lazy">
+              <span class="experience-image-index">01 / FULL BODY</span>
+            </button>
+            <div class="experience-copy">
+              <p class="eyebrow">60 or 90 minutes</p>
+              <h3>Classic Relaxation</h3>
+              <p>Flowing, unhurried strokes with gentle-to-medium pressure to unwind everyday fatigue.</p>
+              <div class="experience-bottom"><strong>From ₹1,299</strong><button type="button" class="experience-link" data-select-item="classic-relaxation">Choose experience ↗</button></div>
+            </div>
+          </article>
+          <article class="experience-card" data-gsap-reveal>
+            <button class="experience-image" type="button" data-select-item="abhyanga-herbal-oil" aria-label="Select Abhyanga Warm Herbal Oil Ritual">
+              <img src="/assets/images/ayurvedic-ritual.jpg" alt="Brass vessel with warm herbal oil and botanical compresses" width="1200" height="900" loading="lazy">
+              <span class="experience-image-index">02 / AYURVEDIC</span>
+            </button>
+            <div class="experience-copy">
+              <p class="eyebrow">60 or 90 minutes</p>
+              <h3>Abhyanga Warm Oil</h3>
+              <p>A grounding, warm-oil ritual inspired by traditional Ayurvedic bodywork.</p>
+              <div class="experience-bottom"><strong>From ₹1,599</strong><button type="button" class="experience-link" data-select-item="abhyanga-herbal-oil">Choose experience ↗</button></div>
+            </div>
+          </article>
+          <article class="experience-card" data-gsap-reveal>
+            <button class="experience-image" type="button" data-select-item="couples-serene-escape" data-force-couple="true" aria-label="Select Couples Serene Escape">
+              <img src="/assets/images/couple-suite.jpg" alt="Private couple suite prepared with two massage beds" width="1200" height="900" loading="lazy">
+              <span class="experience-image-index">03 / FOR TWO</span>
+            </button>
+            <div class="experience-copy">
+              <p class="eyebrow">90 minutes · Couple suite</p>
+              <h3>Couples Serene Escape</h3>
+              <p>A side-by-side massage journey planned for two guests in a private suite.</p>
+              <div class="experience-bottom"><strong>₹4,499 for two</strong><button type="button" class="experience-link" data-select-item="couples-serene-escape" data-force-couple="true">Choose experience ↗</button></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
 
     <!-- THE SANCTUARY STANDARD & SPACE TO SETTLE -->
     <section class="section" id="sanctuary" aria-labelledby="sanctuary-heading">
@@ -1032,6 +1134,22 @@
       </div>
     </section>
 
+    <!-- VISIT GUIDE — practical information already present in the business policy -->
+    <section class="visit-guide" id="visit-guide">
+      <div class="container">
+        <div class="visit-guide-heading" data-gsap-reveal>
+          <p class="eyebrow">Before you arrive</p>
+          <h2 class="section-heading">A few details. <em>Then, exhale.</em></h2>
+          <p>From choosing your treatment to confirming your suite, the process stays simple and personal.</p>
+        </div>
+        <div class="visit-guide-grid">
+          <article data-gsap-reveal><span>01</span><h3>Choose your ritual</h3><p>Browse the treatment menu, duration options, and clear INR pricing to find a session that suits your day.</p><a href="#treatments">View the menu ↗</a></article>
+          <article data-gsap-reveal><span>02</span><h3>Send a WhatsApp request</h3><p>Share your preferred date and time. Our front desk will reply to confirm therapist and suite availability.</p><a href="#booking">Request a booking ↗</a></article>
+          <article data-gsap-reveal><span>03</span><h3>Arrive a little early</h3><p>Please arrive around 10 minutes before your confirmed slot for a brief comfort and pressure consultation.</p><a href="#location">Find the sanctuary ↗</a></article>
+        </div>
+      </div>
+    </section>
+
     <!-- FAQ (EXACT MATCH WITH FAQPAGE JSON-LD) -->
     <section class="section section-tinted" id="faq" aria-labelledby="faq-heading">
       <div class="container faq-layout">
@@ -1170,6 +1288,9 @@
     </div>
   </dialog>
 
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="/motion.js"></script>
   <script type="module" src="/app.js"></script>
 </body>
 </html>

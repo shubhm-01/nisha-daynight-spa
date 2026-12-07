@@ -1,5 +1,5 @@
 /**
- * Aqua Serene Parlour - HSR Layout, Bengaluru
+ * Aqua Serene Spa - HSR Layout, Bengaluru
  * Single Source of Truth (v2)
  *
  * Update verified business fields marked [VERIFY] before custom domain cutover.
@@ -7,8 +7,8 @@
  */
 
 export const BUSINESS = {
-  brandName: "Aqua Serene Parlour - HSR Layout",
-  shortName: "Aqua Serene Parlour",
+  brandName: "Aqua Serene Spa - HSR Layout",
+  shortName: "Aqua Serene Spa",
   tagline: "A quieter kind of luxury on 14th Main Road.",
   address: {
     street: "254, 14th Main Rd, Sector 5, HSR Layout",
@@ -76,11 +76,11 @@ export const BUSINESS = {
     "No online payment is collected on this website. Submitting this form opens a pre-filled WhatsApp message; your appointment is confirmed manually by our front desk.",
   // [VERIFY] Replace with exact Google Business Profile share link and review link
   gbpUrl:
-    "https://www.google.com/maps/search/?api=1&query=Aqua+Serene+Parlour+-+HSR+Layout,+254,+14th+Main+Rd,+Sector+5,+HSR+Layout,+Bengaluru,+Karnataka+560102",
+    "https://www.google.com/maps/search/?api=1&query=Aqua+Serene+Spa+-+HSR+Layout,+254,+14th+Main+Rd,+Sector+5,+HSR+Layout,+Bengaluru,+Karnataka+560102",
   gbpReviewUrl:
-    "https://www.google.com/search?q=Aqua+Serene+Parlour+HSR+Layout+Bengaluru+reviews",
+    "https://www.google.com/search?q=Aqua+Serene+Spa+HSR+Layout+Bengaluru+reviews",
   mapEmbedUrl:
-    "https://www.google.com/maps?q=Aqua+Serene+Parlour+-+HSR+Layout,+254,+14th+Main+Rd,+Sector+5,+HSR+Layout,+Bengaluru,+Karnataka+560102&output=embed",
+    "https://www.google.com/maps?q=Aqua+Serene+Spa+-+HSR+Layout,+254,+14th+Main+Rd,+Sector+5,+HSR+Layout,+Bengaluru,+Karnataka+560102&output=embed",
   // [VERIFY] Update to custom domain (e.g., https://aquaserenespa.in/) upon cutover
   canonicalUrl: "https://aquaserenespa.pages.dev/",
   // [VERIFY] Confirm exact latitude & longitude from Google Business Profile pin
@@ -308,7 +308,7 @@ export const GALLERY_ITEMS = [
     width: 1408,
     height: 792,
     caption: "Private AC Single Suite · Warm travertine walls and crisp alabaster linen",
-    alt: "Private indoor single treatment suite at Aqua Serene Parlour with honed travertine walls, timber massage bed, alabaster linen, and eucalyptus"
+    alt: "Private indoor single treatment suite at Aqua Serene Spa with honed travertine walls, timber massage bed, alabaster linen, and eucalyptus"
   },
   {
     id: "gallery-oils",
@@ -346,7 +346,7 @@ export const GALLERY_ITEMS = [
 
 export const FAQS = [
   {
-    question: "Where exactly is Aqua Serene Parlour located in HSR Layout?",
+    question: "Where exactly is Aqua Serene Spa located in HSR Layout?",
     answer:
       "We are located at 254, 14th Main Rd, Sector 5, HSR Layout, Bengaluru, Karnataka 560102, near Nemo Aqua Pets. Use our Google Maps directions link for the easiest approach, and call our front desk if you would like nearby parking guidance before arriving."
   },
@@ -389,7 +389,7 @@ export const LEGAL_POLICIES = {
       <h3>Information You Share</h3>
       <p>Details entered into the appointment request form—such as your name, 10-digit mobile number, preferred treatment, date, and notes—are used solely to prepare your WhatsApp booking message and coordinate your visit.</p>
       <h3>WhatsApp Communication & Zero Online Payments</h3>
-      <p>This static website does not store form submissions in a database, does not set tracking cookies, and does not process online payments. When you click "Send Request on WhatsApp", your browser opens WhatsApp directly to message Aqua Serene Parlour.</p>
+      <p>This static website does not store form submissions in a database, does not set tracking cookies, and does not process online payments. When you click "Send Request on WhatsApp", your browser opens WhatsApp directly to message Aqua Serene Spa.</p>
       <h3>Contact & Data Questions</h3>
       <p>If you have any questions about information shared during your enquiry, please call or message our front desk on +91 87970 67041.</p>
     `
@@ -409,7 +409,7 @@ export const LEGAL_POLICIES = {
     title: "Wellness & Hygiene Standards",
     bodyHtml: `
       <h3>Professional Therapeutic Sanctuary</h3>
-      <p>Aqua Serene Parlour - HSR Layout operates strictly as a professional, hygienic wellness and relaxation sanctuary. All therapies are non-medical wellness services and are not a substitute for clinical diagnosis or physiotherapy.</p>
+      <p>Aqua Serene Spa - HSR Layout operates strictly as a professional, hygienic wellness and relaxation sanctuary. All therapies are non-medical wellness services and are not a substitute for clinical diagnosis or physiotherapy.</p>
       <h3>Room Preparation Between Guests</h3>
       <p>Freshly laundered linens, clean towels, and single-use essentials are prepared for every session. Treatment tables, oil warmers, stones, and high-touch surfaces are sanitised between appointments.</p>
       <h3>Guest Comfort & Consent</h3>
